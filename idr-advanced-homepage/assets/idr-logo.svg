@@ -1,0 +1,8 @@
+
+<svg width="420" height="120" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg">
+<polygon points="60,10 110,40 60,70 10,40" fill="#ff6b00"/>
+<polygon points="10,40 60,70 60,110 10,80" fill="#111111"/>
+<polygon points="110,40 60,70 60,110 110,80" fill="#ff8c33"/>
+<text x="140" y="55" font-family="Inter, Arial" font-size="26" fill="#111" font-weight="600">Institute of</text>
+<text x="140" y="85" font-family="Inter, Arial" font-size="30" fill="#ff6b00" font-weight="700">Digital Risk</text>
+</svg>
